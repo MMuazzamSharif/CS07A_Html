@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MUAZZAM TIMEPIECES | Luxury Watches</title>
+</head>
+<body bgcolor="#101010" text="white" link="#D4AF37" vlink="#D4AF37">
+    <!-- HEADER -->
+    <table width="100%" bgcolor="#080808" cellpadding="25">
+        <tr>
+            <td align="center">
+                <font color="#D4AF37" size="7"><b>MUAZZAM TIMEPIECES</b></font>
+                <br>
+                <font color="white" size="3">THE ART OF LUXURY WATCHMAKING</font>
+            </td>
+        </tr>
+    </table>
+    <!-- NAVIGATION -->
+    <br>
+    <center>
+        <font size="4">
+            <a href="#home">HOME</a> &nbsp; | &nbsp;
+            <a href="#collection">COLLECTION</a> &nbsp; | &nbsp;
+            <a href="#about">ABOUT US</a> &nbsp; | &nbsp;
+            <a href="#contact">CONTACT</a>
+        </font>
+    </center>
+    <hr color="#D4AF37">
+    <!-- HOME SECTION -->
+    <table width="100%" cellpadding="25" id="home">
+        <tr>
+            <td width="50%" align="center">
+                <font color="#D4AF37" size="4">TIMELESS ELEGANCE</font>
+                <h1><font color="white" size="7">DEFINE YOUR TIME.</font></h1>
+                <p><font color="#CCCCCC" size="4">Discover the world of extraordinary luxury watches. Experience timeless elegance, exceptional designs and the beauty of fine watchmaking.</font></p>
+                <br>
+                <a href="#collection"><font color="#D4AF37" size="4">EXPLORE OUR COLLECTION</font></a>
+            </td>
+            <td width="50%" align="center">
+                <img src="https://wristaficionado.com/cdn/shop/files/jacob-co-astronomia-at150-40-ac-sd-a-gravitational-triple-axis-automatic-tourbillon-piece-unique-2018-jacob-co-1155822441.jpg?v=1744644818&width=2160" width="400" alt="Jacob and Co Astronomia Tourbillon">
+            </td>
+        </tr>
+    </table>
+    <hr color="#D4AF37">
+    <!-- COLLECTION SECTION -->
+    <center>
+        <br>
+        <font color="#D4AF37" size="3">OUR EXCLUSIVE COLLECTION</font>
+        <h1 id="collection"><font color="white" size="7">THE MASTERPIECE COLLECTION</font></h1>
+        <p><font color="#CCCCCC" size="4">Extraordinary Timepieces for Extraordinary People</font></p>
+        <p>Discover the beauty of high-end mechanical watchmaking.</p>
+    </center>
+    <!-- FIRST ROW -->
+    <table width="100%" cellpadding="15">
+        <tr align="center">
+            <td width="33%" bgcolor="#1C1C1C">
+                <img src="https://wristaficionado.com/cdn/shop/files/jacob-co-astronomia-at150-40-ac-sd-a-gravitational-triple-axis-automatic-tourbillon-piece-unique-2018-jacob-co-1155822441.jpg?v=1744644818&width=2160" width="230" alt="Jacob and Co Astronomia">
+                <h2><font color="#D4AF37">ASTRONOMIA ROYAL</font></h2>
+                <p>Triple-Axis Tourbillon Inspired Timepiece</p>
+                <h3><font color="#D4AF37">$120,000</font></h3>
+                <a href="mailto:contact@example.com">DISCOVER MORE</a>
+            </td>
+            <td width="33%" bgcolor="#1C1C1C">
+                <img src="https://monochrome-watches.com/app/uploads/2025/06/2015-Audemars-piguet-royal-oak-perpetual-calendar-26574OR.jpg" width="230" alt="Audemars Piguet Royal Oak">
+                <h2><font color="#D4AF37">ROYAL OAK PRESTIGE</font></h2>
+                <p>Rose Gold Perpetual Calendar Style</p>
+                <h3><font color="#D4AF37">$95,000</font></h3>
+                <a href="mailto:contact@example.com">DISCOVER MORE</a>
+            </td>
+            <td width="33%" bgcolor="#1C1C1C">
+                <img src="https://www.christies.com/img/LotImages/2021/DUB/2021_DUB_20177_0029_000%28richard_mille_rm055_bubba_watson_black_edition_a_titanium_skeleton_dia070828%29.jpg?mode=max" width="230" alt="Richard Mille Skeleton">
+                <h2><font color="#D4AF37">IMPERIAL SKELETON</font></h2>
+                <p>Black Titanium Mechanical Design</p>
+                <h3><font color="#D4AF37">$150,000</font></h3>
+                <a href="mailto:contact@example.com">DISCOVER MORE</a>
+            </td>
+        </tr>
+    </table>
+    <!-- SECOND ROW -->
+    <table width="100%" cellpadding="15">
+        <tr align="center">
+            <td width="33%" bgcolor="#1C1C1C">
+                <img src="https://cdn.snkrdunk.com/uploads/media/20220426042823-0.jpeg" width="230" alt="Patek Philippe Grand Complications">
+                <h2><font color="#D4AF37">GRAND COMPLICATION</font></h2>
+                <p>Intricate Skeleton Luxury Watch</p>
+                <h3><font color="#D4AF37">$180,000</font></h3>
+                <a href="mailto:contact@example.com">DISCOVER MORE</a>
+            </td>
+            <td width="33%" bgcolor="#1C1C1C">
+                <img src="https://www.acollectedman.com/cdn/shop/files/833694c69ab2cbf7de8cb639c8db37d9_2048x2048.jpg?v=1719914068" width="230" alt="Breguet Tourbillon">
+                <h2><font color="#D4AF37">GOLD TOURBILLON</font></h2>
+                <p>Classic Mechanical Tourbillon</p>
+                <h3><font color="#D4AF37">$75,000</font></h3>
+                <a href="mailto:contact@example.com">DISCOVER MORE</a>
+            </td>
+            <td width="33%" bgcolor="#1C1C1C">
+                <img src="https://www.relogioserelogios.com.br/images/noticias/3788/bigbangintegraltourbillonfullsapphire.jpg" width="230" alt="Hublot Sapphire Tourbillon">
+                <h2><font color="#D4AF37">SAPPHIRE ELITE</font></h2>
+                <p>Transparent Sapphire Tourbillon</p>
+                <h3><font color="#D4AF37">$110,000</font></h3>
+                <a href="mailto:contact@example.com">DISCOVER MORE</a>
+            </td>
+        </tr>
+    </table>
+    <center>
+        <h2><font color="#D4AF37">TIME IS THE ULTIMATE LUXURY</font></h2>
+    </center>
+    <hr color="#D4AF37">
+    <!-- ABOUT US -->
+    <center>
+        <br>
+        <font color="#D4AF37" size="3">OUR STORY</font>
+        <h1 id="about"><font color="white" size="7">ABOUT MUAZZAM</font></h1>
+        <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=800" width="450" alt="Luxury Watch Craftsmanship">
+        <p><font color="#CCCCCC" size="4">Welcome to Muazzam Timepieces, where luxury meets timeless craftsmanship.</font></p>
+        <p>We believe that a watch is more than just an instrument to measure time. It represents personality, confidence, elegance and success.</p>
+        <p>Our collection celebrates the beauty of traditional analogue watches and extraordinary watchmaking designs.</p>
+        <p>Our mission is to bring timeless luxury and sophistication to every wrist.</p>
+    </center>
+    <hr color="#D4AF37">
+    <!-- WHY CHOOSE US -->
+    <center>
+        <br>
+        <h1><font color="#D4AF37">WHY CHOOSE US?</font></h1>
+    </center>
+    <table width="100%" cellpadding="20">
+        <tr align="center">
+            <td width="33%">
+                <h2><font color="#D4AF37">PREMIUM QUALITY</font></h2>
+                <p>Exceptional designs and carefully selected luxury timepieces.</p>
+            </td>
+            <td width="33%">
+                <h2><font color="#D4AF37">TIMELESS DESIGN</font></h2>
+                <p>Classic elegance that never goes out of style.</p>
+            </td>
+            <td width="33%">
+                <h2><font color="#D4AF37">CUSTOMER CARE</font></h2>
+                <p>We believe in providing an excellent customer experience.</p>
+            </td>
+        </tr>
+    </table>
+    <hr color="#D4AF37">
+    <!-- CONTACT -->
+    <center>
+        <br>
+        <font color="#D4AF37" size="3">GET IN TOUCH</font>
+        <h1 id="contact"><font color="white" size="7">CONTACT US</font></h1>
+        <p>Interested in our exclusive watch collection? We would love to hear from you.</p>
+        <h3><font color="#D4AF37">EMAIL</font></h3>
+        <p>contact@example.com</p>
+        <h3><font color="#D4AF37">PHONE</font></h3>
+        <p>+92 300 1234567</p>
+        <br>
+        <a href="mailto:contact@example.com"><font color="#D4AF37" size="4">SEND US AN EMAIL</font></a>
+    </center>
+    <br>
+    <hr color="#D4AF37">
+    <!-- FOOTER -->
+    <table width="100%" bgcolor="#080808" cellpadding="25">
+        <tr>
+            <td align="center">
+                <font color="#D4AF37" size="6"><b>MUAZZAM TIMEPIECES</b></font>
+                <p><font color="white">TIMELESS ELEGANCE, EVERY SECOND.</font></p>
+                <p><font color="gray">© 2026 Muazzam Timepieces. All Rights Reserved.</font></p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
